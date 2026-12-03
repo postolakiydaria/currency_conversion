@@ -53,6 +53,5 @@ if __name__ == '__main__':
                 print(f"Сумма в рублях: {result['amount_in_rub']:.2f} RUB")
                 print(f"Комиссия (2%): {result['commission_in_rub']:.2f} RUB")
                 print(f"Вы получаете: {result['final_amount']:.2f} {result['to_code']}")
-
         except (ValueError, KeyError) as e:
             print(f"Ошибка: {e}")
