@@ -17,24 +17,24 @@ pip install .
 
 Чтобы запустить программу и посмотреть доступные команды, используйте:
 
-project.py --help
+currency_conversion.py --help
 
 Основные команды программы:
 
 Показать текущие курсы всех валют:
-project.py rates
+currency_conversion.py rates
 
 Конвертировать сумму:
-project.py convert <сумма> <код_из> <код_в>
-(Пример: project.py convert 100 USD EUR)
+currency_conversion.py convert <сумма> <код_из> <код_в>
+(Пример: currency_conversion.py convert 100 USD EUR)
 
 Обновить курс валюты:
-project.py update <код_валюты> <новый_курс>
-(Пример: project.py update USD 95.0)
+currency_conversion.py update <код_валюты> <новый_курс>
+(Пример: currency_conversion.py update USD 95.0)
 
 Добавить новую валюту:
-project.py add <код_валюты> <название> <курс>
-(Пример: project.py add CHF Франк 105.0)
+currency_conversion.py add <код_валюты> <название> <курс>
+(Пример: currency_conversion.py add CHF Франк 105.0)
 
 ## Author
 

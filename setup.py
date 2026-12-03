@@ -7,7 +7,7 @@ setup(
     name='currency_conversion',
     version='0.0.1',
     packages=find_packages("."),
-    scripts=['bin/project.py'],
+    scripts=['bin/currency_conversion.py'],
     url='https://github.com/postolakiydaria/currency_conversion/',
     license='Apache-2.0',
     author='Daria Postolakiy',
