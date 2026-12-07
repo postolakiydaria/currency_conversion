@@ -9,9 +9,12 @@ class ExchangeRate:
     """
     Класс для управления базой валют и их курсов.
     """
-    def __init__(self, data_file="data.json"):
+    def __init__(self):
+        """
+        Конструктор класса ExchangeRate.
+        """
+        self._data_file = "tests/data.json"
         self._currencies = {}
-        self._data_file = data_file
         self._load_data()
 
     def _load_data(self):

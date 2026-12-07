@@ -6,9 +6,12 @@ from .constants import COMMISSION_RATE
 class Converter:
     """
     Класс-калькулятор для конвертации валют с учетом комиссии.
-    :param exchange_rate: Объект класса ExchangeRate, откуда берутся курсы.
     """
     def __init__(self, exchange_rate):
+        """
+            Конструктор класса Converter.
+            :param exchange_rate: Объект класса ExchangeRate, откуда берутся курсы.
+            """
         self._exchange_rate = exchange_rate
         self._commission_rate = COMMISSION_RATE
 
