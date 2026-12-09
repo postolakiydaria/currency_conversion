@@ -3,8 +3,12 @@
 
 import json
 from pathlib import Path
-from .constants import INITIAL_CURRENCIES
-from .currency import Currency
+try:
+    from .constants import INITIAL_CURRENCIES
+    from .currency import Currency
+except ImportError:
+    from constants import INITIAL_CURRENCIES
+    from currency import Currency 
 
 class ExchangeRate:
     """
