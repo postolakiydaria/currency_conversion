@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 
 
-from .constants import COMMISSION_RATE
+try:
+    from .constants import COMMISSION_RATE
+except:
+    from constants import COMMISSION_RATE
 
 class Converter:
     """
