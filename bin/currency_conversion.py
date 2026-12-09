@@ -1,14 +1,24 @@
-#!/usr/bin/env python3
+#!/usr/bin/env python3 
 
 
 import argparse
-from currency_conversion.exchange import ExchangeRate
-from currency_conversion.converter import Converter
+import importlib.util
+import site
+from pathlib import Path
+
+for sp in site.getsitepackages() + [site.getusersitepackages]:
+    pkg_init = Path(sp) / "currency_conversion" / "__init__.py"
+    if pkg_init.exists():
+        spec = importlib.util.spec_from_file_location("currency_conversion", pkg_init, submodule_search_locations=[str(pkg_init.parent)],)
+        currency_conversion = importlib.util.module_from_spec(spec)
+        importlib.util.sys.modules["currency_conversion"] = currency_conversion
+        spec.loader.exec_module(currency_conversion)
+        break
 
 if __name__ == '__main__':
 
-    exchange = ExchangeRate()
-    converter = Converter(exchange)
+    exchange = currency_conversion.ExchangeRate()
+    converter = currency_conversion.Converter(exchange)
 
     parser = argparse.ArgumentParser(prog="currency-converter",
                                      description="Утилита для конвертации валют и управления курсами.",
