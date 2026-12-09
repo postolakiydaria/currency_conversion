@@ -3,7 +3,7 @@
 
 try:
     from .constants import COMMISSION_RATE
-except:
+except ImportError:
     from constants import COMMISSION_RATE
 
 class Converter:
