@@ -1,7 +1,5 @@
 #!/bin/bash
 
-cd "$(dirname "$0")/.." || exit
-
 echo "1. Показ текущих курсов"
 currency_conversion.py rates
 
