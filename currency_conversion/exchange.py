@@ -2,6 +2,7 @@
 
 
 import json
+from pathlib import Path
 from .constants import INITIAL_CURRENCIES
 from .currency import Currency
 
@@ -11,9 +12,9 @@ class ExchangeRate:
     """
     def __init__(self):
         """
-        Конструктор класса ExchangeRate.
+        Конструктор класса ExchangeRate, инициализирующий хранилище данных и загружающий курсы.
         """
-        self._data_file = "tests/data.json"
+        self._data_file = Path.home() / ".currency_conversion_data.json"
         self._currencies = {}
         self._load_data()
 

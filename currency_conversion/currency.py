@@ -4,11 +4,14 @@
 class Currency:
     """
     Класс, представляющий валюту.
-    :param code: Трехбуквенный код валюты
-    :param name: Полное название валюты.
-    :param rate: Текущий курс валюты по отношению к рублю.
     """
     def __init__(self, code, name, rate):
+        """
+        Конструктор класса Currency.
+        :param code: Трехбуквенный код валюты
+        :param name: Полное название валюты.
+        :param rate: Текущий курс валюты по отношению к рублю.
+        """
         self._code = code
         self._name = name
         self._rate = rate
